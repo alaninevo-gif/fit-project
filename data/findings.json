@@ -1,0 +1,404 @@
+{
+  "cheaper_than_last_14_days": [
+    {
+      "chain": "ramilevy",
+      "checked": 34559,
+      "pct_really_cheaper": 99.39
+    },
+    {
+      "chain": "shufersal",
+      "checked": 26424,
+      "pct_really_cheaper": 100
+    }
+  ],
+  "chains": [
+    {
+      "chain": "ramilevy",
+      "all_days": {
+        "days": 19,
+        "promotions_per_day": 684,
+        "items_on_promo_pct": 50.57,
+        "discount_pct": 20.357
+      },
+      "hanukkah": {
+        "days": 8,
+        "promotions_per_day": 667.125,
+        "items_on_promo_pct": 49.669,
+        "discount_pct": 20.11
+      },
+      "other_days": {
+        "days": 11,
+        "promotions_per_day": 696.273,
+        "items_on_promo_pct": 51.226,
+        "discount_pct": 20.537
+      },
+      "usd_correlation_with_promotions": 0.042
+    },
+    {
+      "chain": "shufersal",
+      "all_days": {
+        "days": 19,
+        "promotions_per_day": 527.368,
+        "items_on_promo_pct": 39.269,
+        "discount_pct": 19.877
+      },
+      "hanukkah": {
+        "days": 8,
+        "promotions_per_day": 521.375,
+        "items_on_promo_pct": 38.941,
+        "discount_pct": 19.914
+      },
+      "other_days": {
+        "days": 11,
+        "promotions_per_day": 531.727,
+        "items_on_promo_pct": 39.508,
+        "discount_pct": 19.85
+      },
+      "usd_correlation_with_promotions": 0.083
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-11-16",
+      "chain": "ramilevy",
+      "items": 3513,
+      "promotions": 691,
+      "items_on_promo": 1821,
+      "discount_pct": 20.97,
+      "usd_ils": 3.223
+    },
+    {
+      "date": "2026-11-16",
+      "chain": "shufersal",
+      "items": 3513,
+      "promotions": 535,
+      "items_on_promo": 1422,
+      "discount_pct": 19.75,
+      "usd_ils": 3.223
+    },
+    {
+      "date": "2026-11-17",
+      "chain": "ramilevy",
+      "items": 3520,
+      "promotions": 689,
+      "items_on_promo": 1822,
+      "discount_pct": 20.91,
+      "usd_ils": 3.223
+    },
+    {
+      "date": "2026-11-17",
+      "chain": "shufersal",
+      "items": 3520,
+      "promotions": 537,
+      "items_on_promo": 1427,
+      "discount_pct": 19.77,
+      "usd_ils": 3.223
+    },
+    {
+      "date": "2026-11-18",
+      "chain": "ramilevy",
+      "items": 3516,
+      "promotions": 694,
+      "items_on_promo": 1829,
+      "discount_pct": 21.01,
+      "usd_ils": 3.246
+    },
+    {
+      "date": "2026-11-18",
+      "chain": "shufersal",
+      "items": 3516,
+      "promotions": 535,
+      "items_on_promo": 1421,
+      "discount_pct": 19.74,
+      "usd_ils": 3.246
+    },
+    {
+      "date": "2026-11-19",
+      "chain": "ramilevy",
+      "items": 3522,
+      "promotions": 693,
+      "items_on_promo": 1831,
+      "discount_pct": 21.03,
+      "usd_ils": 3.261
+    },
+    {
+      "date": "2026-11-19",
+      "chain": "shufersal",
+      "items": 3522,
+      "promotions": 536,
+      "items_on_promo": 1421,
+      "discount_pct": 19.76,
+      "usd_ils": 3.261
+    },
+    {
+      "date": "2026-12-04",
+      "chain": "ramilevy",
+      "items": 3491,
+      "promotions": 758,
+      "items_on_promo": 1952,
+      "discount_pct": 21.18,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-04",
+      "chain": "shufersal",
+      "items": 3491,
+      "promotions": 505,
+      "items_on_promo": 1327,
+      "discount_pct": 19.6,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-05",
+      "chain": "ramilevy",
+      "items": 3491,
+      "promotions": 758,
+      "items_on_promo": 1952,
+      "discount_pct": 21.18,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-05",
+      "chain": "shufersal",
+      "items": 3491,
+      "promotions": 503,
+      "items_on_promo": 1321,
+      "discount_pct": 19.48,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-06",
+      "chain": "ramilevy",
+      "items": 3489,
+      "promotions": 401,
+      "items_on_promo": 983,
+      "discount_pct": 20.18,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-06",
+      "chain": "shufersal",
+      "items": 3489,
+      "promotions": 504,
+      "items_on_promo": 1321,
+      "discount_pct": 19.68,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-07",
+      "chain": "ramilevy",
+      "items": 3496,
+      "promotions": 657,
+      "items_on_promo": 1727,
+      "discount_pct": 19.6,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-07",
+      "chain": "shufersal",
+      "items": 3496,
+      "promotions": 513,
+      "items_on_promo": 1339,
+      "discount_pct": 20,
+      "usd_ils": 3.291
+    },
+    {
+      "date": "2026-12-08",
+      "chain": "ramilevy",
+      "items": 3495,
+      "promotions": 691,
+      "items_on_promo": 1806,
+      "discount_pct": 19.84,
+      "usd_ils": 3.289
+    },
+    {
+      "date": "2026-12-08",
+      "chain": "shufersal",
+      "items": 3495,
+      "promotions": 517,
+      "items_on_promo": 1356,
+      "discount_pct": 20.02,
+      "usd_ils": 3.289
+    },
+    {
+      "date": "2026-12-09",
+      "chain": "ramilevy",
+      "items": 3493,
+      "promotions": 706,
+      "items_on_promo": 1848,
+      "discount_pct": 20,
+      "usd_ils": 3.269
+    },
+    {
+      "date": "2026-12-09",
+      "chain": "shufersal",
+      "items": 3493,
+      "promotions": 525,
+      "items_on_promo": 1370,
+      "discount_pct": 20.02,
+      "usd_ils": 3.269
+    },
+    {
+      "date": "2026-12-10",
+      "chain": "ramilevy",
+      "items": 3496,
+      "promotions": 708,
+      "items_on_promo": 1855,
+      "discount_pct": 20.04,
+      "usd_ils": 3.287
+    },
+    {
+      "date": "2026-12-10",
+      "chain": "shufersal",
+      "items": 3496,
+      "promotions": 531,
+      "items_on_promo": 1382,
+      "discount_pct": 20,
+      "usd_ils": 3.287
+    },
+    {
+      "date": "2026-12-11",
+      "chain": "ramilevy",
+      "items": 3499,
+      "promotions": 708,
+      "items_on_promo": 1858,
+      "discount_pct": 20.05,
+      "usd_ils": 3.285
+    },
+    {
+      "date": "2026-12-11",
+      "chain": "shufersal",
+      "items": 3499,
+      "promotions": 539,
+      "items_on_promo": 1402,
+      "discount_pct": 20.06,
+      "usd_ils": 3.285
+    },
+    {
+      "date": "2026-12-12",
+      "chain": "ramilevy",
+      "items": 3503,
+      "promotions": 708,
+      "items_on_promo": 1861,
+      "discount_pct": 19.99,
+      "usd_ils": 3.326
+    },
+    {
+      "date": "2026-12-12",
+      "chain": "shufersal",
+      "items": 3503,
+      "promotions": 539,
+      "items_on_promo": 1398,
+      "discount_pct": 20.05,
+      "usd_ils": 3.326
+    },
+    {
+      "date": "2026-12-13",
+      "chain": "ramilevy",
+      "items": 3503,
+      "promotions": 626,
+      "items_on_promo": 1581,
+      "discount_pct": 19.48,
+      "usd_ils": 3.326
+    },
+    {
+      "date": "2026-12-13",
+      "chain": "shufersal",
+      "items": 3503,
+      "promotions": 525,
+      "items_on_promo": 1360,
+      "discount_pct": 20.12,
+      "usd_ils": 3.326
+    },
+    {
+      "date": "2026-12-14",
+      "chain": "ramilevy",
+      "items": 3508,
+      "promotions": 690,
+      "items_on_promo": 1759,
+      "discount_pct": 19.8,
+      "usd_ils": 3.326
+    },
+    {
+      "date": "2026-12-14",
+      "chain": "shufersal",
+      "items": 3508,
+      "promotions": 535,
+      "items_on_promo": 1371,
+      "discount_pct": 19.9,
+      "usd_ils": 3.326
+    },
+    {
+      "date": "2026-12-15",
+      "chain": "ramilevy",
+      "items": 3501,
+      "promotions": 696,
+      "items_on_promo": 1777,
+      "discount_pct": 20.2,
+      "usd_ils": 3.314
+    },
+    {
+      "date": "2026-12-15",
+      "chain": "shufersal",
+      "items": 3501,
+      "promotions": 535,
+      "items_on_promo": 1369,
+      "discount_pct": 19.96,
+      "usd_ils": 3.314
+    },
+    {
+      "date": "2026-12-16",
+      "chain": "ramilevy",
+      "items": 3502,
+      "promotions": 696,
+      "items_on_promo": 1777,
+      "discount_pct": 20.19,
+      "usd_ils": 3.356
+    },
+    {
+      "date": "2026-12-16",
+      "chain": "shufersal",
+      "items": 3502,
+      "promotions": 534,
+      "items_on_promo": 1371,
+      "discount_pct": 19.94,
+      "usd_ils": 3.356
+    },
+    {
+      "date": "2026-12-17",
+      "chain": "ramilevy",
+      "items": 3503,
+      "promotions": 712,
+      "items_on_promo": 1808,
+      "discount_pct": 20.63,
+      "usd_ils": 3.379
+    },
+    {
+      "date": "2026-12-17",
+      "chain": "shufersal",
+      "items": 3503,
+      "promotions": 537,
+      "items_on_promo": 1377,
+      "discount_pct": 19.92,
+      "usd_ils": 3.379
+    },
+    {
+      "date": "2026-12-18",
+      "chain": "ramilevy",
+      "items": 3494,
+      "promotions": 714,
+      "items_on_promo": 1802,
+      "discount_pct": 20.51,
+      "usd_ils": 3.363
+    },
+    {
+      "date": "2026-12-18",
+      "chain": "shufersal",
+      "items": 3494,
+      "promotions": 535,
+      "items_on_promo": 1374,
+      "discount_pct": 19.89,
+      "usd_ils": 3.363
+    }
+  ]
+}
